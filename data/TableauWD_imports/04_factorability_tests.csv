@@ -1,0 +1,2 @@
+n_obs,n_vars,kmo_overall,bartlett_chi2,bartlett_df,bartlett_p,method
+27161,17,0.42101741159842077,18756973.296784144,136,0.0,scipy_fallback
