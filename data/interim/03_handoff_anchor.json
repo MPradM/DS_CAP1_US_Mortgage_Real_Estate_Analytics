@@ -1,0 +1,21 @@
+{
+  "notebook": "03_demographics_rent_correlation.ipynb",
+  "source_anchor": "../data/interim/02_handoff_anchor.json",
+  "rows": 27161,
+  "parity_cols": [
+    "family_mean",
+    "hi_mean"
+  ],
+  "engineered_cols": [
+    "pop_density",
+    "weighted_median_age",
+    "pop_bracket",
+    "rent_pct_of_income"
+  ],
+  "artifacts": {
+    "train_features_nb3": "../data/processed/train_features_nb3.csv",
+    "demographic_summary_stats": "../outputs/tables/03_demographic_summary_stats.csv",
+    "marital_by_pop_bracket": "../outputs/tables/03_marital_by_pop_bracket.csv",
+    "correlation_matrix": "../outputs/tables/03_correlation_matrix.csv"
+  }
+}

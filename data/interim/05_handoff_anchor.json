@@ -1,0 +1,25 @@
+{
+  "notebook": "05_mortgage_regression_nation_state.ipynb",
+  "source_anchor": "../data/interim/04_handoff_anchor.json",
+  "target_col": "hc_mortgage_mean",
+  "modeled_train_rows": 26719,
+  "states_modeled": 52,
+  "caveats": {
+    "nb4_kmo_fallback": 0.421,
+    "factor_score_tails_audited": true
+  },
+  "test_audit": {
+    "test_file_present": true,
+    "test_rows": 11677,
+    "test_target_missing": 245,
+    "deployment_file_provided": false
+  },
+  "artifacts": {
+    "national_ols_summary": "../outputs/tables/05_national_ols_summary.csv",
+    "national_ols_base_coef": "../outputs/tables/05_national_ols_base_coef.csv",
+    "factor_tail_audit": "../outputs/tables/05_factor_tail_audit.csv",
+    "state_ols_summary": "../outputs/tables/05_state_ols_summary.csv",
+    "test_target_audit": "../outputs/tables/05_test_target_audit.csv",
+    "regression_diagnostics": "../outputs/figures/05_regression_diagnostics.png"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "notebook": "01_data_audit_keys_missingness.ipynb",
+  "raw_shapes": {
+    "train": [
+      27321,
+      80
+    ],
+    "test": [
+      11709,
+      80
+    ]
+  },
+  "processed_shapes": {
+    "train": [
+      27161,
+      80
+    ],
+    "test": [
+      11677,
+      80
+    ]
+  },
+  "target_col": "hc_mortgage_mean",
+  "target_audit": {
+    "train_na_raw": 573,
+    "test_na_raw": 268,
+    "train_na_dedup": 442,
+    "test_na_dedup": 245
+  },
+  "deployment_file_provided": false,
+  "artifacts": {
+    "train_processed": "../data/processed/train_processed.csv",
+    "test_processed": "../data/processed/test_processed.csv",
+    "missingness_audit": "../outputs/tables/01_missingness_audit.csv",
+    "key_audit_summary": "../outputs/tables/01_key_audit_summary.csv"
+  }
+}

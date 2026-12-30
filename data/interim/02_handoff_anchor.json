@@ -1,0 +1,17 @@
+{
+  "notebook": "02_debt_and_income_eda.ipynb",
+  "source_anchor": "../data/interim/01_handoff_anchor.json",
+  "rows": 27161,
+  "engineered_cols": [
+    "bad_debt",
+    "good_debt",
+    "remaining_income"
+  ],
+  "income_note": "family_mean exceeds hi_mean in this extract; clipped remaining_income median is 0.0.",
+  "artifacts": {
+    "train_features_nb2": "../data/processed/train_features_nb2.csv",
+    "top_2500_second_mortgage": "../outputs/tables/02_top_2500_second_mortgage.csv",
+    "debt_summary_stats": "../outputs/tables/02_debt_summary_stats.csv",
+    "income_summary_stats": "../outputs/tables/02_income_summary_stats.csv"
+  }
+}

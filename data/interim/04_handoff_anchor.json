@@ -1,0 +1,23 @@
+{
+  "notebook": "04_factor_analysis.ipynb",
+  "source_anchor": "../data/interim/03_handoff_anchor.json",
+  "rows": 27161,
+  "parity_cols": [
+    "family_mean",
+    "hi_mean"
+  ],
+  "factor_method": "PCA+Varimax_fallback",
+  "engineered_cols": [
+    "Factor_1",
+    "Factor_2",
+    "Factor_3",
+    "Factor_4"
+  ],
+  "artifacts": {
+    "train_features_nb4": "../data/processed/train_features_nb4.csv",
+    "factorability_tests": "../outputs/tables/04_factorability_tests.csv",
+    "scree_eigenvalues": "../outputs/tables/04_scree_eigenvalues.csv",
+    "factor_loadings": "../outputs/tables/04_factor_loadings.csv",
+    "factor_score_summary": "../outputs/tables/04_factor_score_summary.csv"
+  }
+}
