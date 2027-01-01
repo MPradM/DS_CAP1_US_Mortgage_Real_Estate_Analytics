@@ -44,6 +44,5 @@ models/*.h5
 !outputs/TableauWD_exports/
 
 # Tableau temporary / lock / backup files
-*.twbx~
 *.tmp
 TableauTemp/
